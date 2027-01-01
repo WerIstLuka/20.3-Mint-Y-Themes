@@ -2660,6 +2660,8 @@ list {
   color: $text_color;
   background-color: $base_color;
   border-color: $borders_color;
+  border-style: solid;
+  border-width: 1px;
 
   > row { padding: 2px; }
   > row.expander { padding: 0px; }
