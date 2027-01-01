@@ -1365,6 +1365,7 @@ window.devel {
     &, &:hover, &:active, &:checked, &:disabled {
       border-radius: 3px;
       border-style: solid;
+      background-clip: padding-box;
     }
   }
   .linked:not(.vertical):not(.path-bar) {
