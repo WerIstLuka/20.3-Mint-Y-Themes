@@ -1074,7 +1074,7 @@ searchbar > revealer > box {
 windowcontrols {
   $_wm_backdrop_icon_color: if($variant == 'light', darken($wm_icon_unfocused_bg, 5%), lighten($wm_icon_unfocused_bg, 5%));
 
-  border-spacing: 6px;
+  border-spacing: 0;
 
   &:not(.empty) {
     &.start:dir(ltr),
@@ -1120,6 +1120,11 @@ windowcontrols {
         color: $selected_fg_color;
       }
       @include draw_circle($selected_bg_color);
+
+      background-position: content-box;
+
+      &:dir(ltr) { padding-right: 0; }
+      &:dir(rtl) { padding-left: 0; }
 
       &:backdrop { @include draw-circle($_wm_backdrop_icon_color); }
       &:hover { @include draw-circle(lighten($selected_bg_color, 5%)); }
