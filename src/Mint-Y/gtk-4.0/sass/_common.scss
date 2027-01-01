@@ -1093,7 +1093,6 @@ windowcontrols {
     min-height: 20px;
     @extend .image-button;
 
-    padding: 5px 2px;
 
     @include button(undecorated);
     // &:hover, &:active, &:checked { background-color: transparent; }
@@ -1112,6 +1111,7 @@ windowcontrols {
         background-position: center;
         background-repeat: no-repeat;
         border-width: 0;
+        padding: 5px 2px;
       }
     }
 
@@ -1121,7 +1121,7 @@ windowcontrols {
       }
       @include draw_circle($selected_bg_color);
 
-      background-position: content-box;
+      background-origin: content-box;
 
       &:dir(ltr) { padding-right: 0; }
       &:dir(rtl) { padding-left: 0; }
